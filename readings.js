@@ -77,19 +77,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "상품",
-        "definition": "교환을 위해 생산되는 노동의 산물"
+        "definition": "교환을 위해 생산되는 노동의 산물",
+        "english": "Commodity"
       },
       {
         "term": "사용가치",
-        "definition": "어떤 필요를 충족하는 사물의 유용성"
+        "definition": "어떤 필요를 충족하는 사물의 유용성",
+        "english": "Use-value"
       },
       {
         "term": "교환가치",
-        "definition": "상품이 다른 상품과 교환되는 양적 비율; 가치의 표현 형태"
+        "definition": "상품이 다른 상품과 교환되는 양적 비율; 가치의 표현 형태",
+        "english": "Exchange-value"
       },
       {
         "term": "물신주의",
-        "definition": "생산자들 사이의 사회적 관계가 상품들 자체의 관계처럼 나타나는 현상"
+        "definition": "생산자들 사이의 사회적 관계가 상품들 자체의 관계처럼 나타나는 현상",
+        "english": "Commodity fetishism"
       }
     ]
   },
@@ -171,19 +175,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "사회적 사실",
-        "definition": "개인 외부에 존재하면서 개인에게 구속력을 행사하는 집합적 행위·사고 방식"
+        "definition": "개인 외부에 존재하면서 개인에게 구속력을 행사하는 집합적 행위·사고 방식",
+        "english": "Social fact"
       },
       {
         "term": "집합표상",
-        "definition": "집합적 삶에서 형성되고 공유되는 관념과 상징"
+        "definition": "집합적 삶에서 형성되고 공유되는 관념과 상징",
+        "english": "Collective representations"
       },
       {
         "term": "성과 속",
-        "definition": "종교적 삶에서 분리되고 금지로 보호되는 성스러운 영역과 일상적인 속된 영역의 구별"
+        "definition": "종교적 삶에서 분리되고 금지로 보호되는 성스러운 영역과 일상적인 속된 영역의 구별",
+        "english": "Sacred and profane"
       },
       {
         "term": "집합적 열광",
-        "definition": "집합적 의례에서 발생하여 구성원들의 감정과 집단적 유대를 고양하는 에너지"
+        "definition": "집합적 의례에서 발생하여 구성원들의 감정과 집단적 유대를 고양하는 에너지",
+        "english": "Collective effervescence"
       }
     ]
   },
@@ -265,19 +273,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "증여",
-        "definition": "자유로운 선물처럼 보이지만 사회적 의무와 관계를 수반하는 이전"
+        "definition": "자유로운 선물처럼 보이지만 사회적 의무와 관계를 수반하는 이전",
+        "english": "Gift"
       },
       {
         "term": "호혜성",
-        "definition": "교환을 통해 관계가 지속되고 상호 응답이 요구되는 원리"
+        "definition": "교환을 통해 관계가 지속되고 상호 응답이 요구되는 원리",
+        "english": "Reciprocity"
       },
       {
         "term": "의무",
-        "definition": "주기·받기·되갚기라는 세 가지 결합된 의무"
+        "definition": "주기·받기·되갚기라는 세 가지 결합된 의무",
+        "english": "Obligation"
       },
       {
         "term": "총체적 사회적 사실",
-        "definition": "경제·법·종교·정치 등 여러 제도적 차원이 동시에 드러나는 현상"
+        "definition": "경제·법·종교·정치 등 여러 제도적 차원이 동시에 드러나는 현상",
+        "english": "Total social fact"
       }
     ]
   },
@@ -359,19 +371,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "역사적 특수주의",
-        "definition": "각 문화 현상을 고유한 역사적 형성 과정 속에서 설명하는 접근"
+        "definition": "각 문화 현상을 고유한 역사적 형성 과정 속에서 설명하는 접근",
+        "english": "Historical particularism"
       },
       {
         "term": "문화",
-        "definition": "역사적으로 형성된 관습과 의미의 구성체"
+        "definition": "역사적으로 형성된 관습과 의미의 구성체",
+        "english": "Culture"
       },
       {
         "term": "전파",
-        "definition": "문화적 특질이 집단 사이를 이동하고 변형되는 과정"
+        "definition": "문화적 특질이 집단 사이를 이동하고 변형되는 과정",
+        "english": "Diffusion"
       },
       {
         "term": "진화론 비판",
-        "definition": "유사한 현상에서 단일한 보편적 발전 단계를 추론하는 방식에 대한 비판"
+        "definition": "유사한 현상에서 단일한 보편적 발전 단계를 추론하는 방식에 대한 비판",
+        "english": "Critique of evolutionism"
       }
     ]
   },
@@ -453,19 +469,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "참여관찰",
-        "definition": "현지의 일상생활에 참여하며 직접 관찰하는 조사 방식"
+        "definition": "현지의 일상생활에 참여하며 직접 관찰하는 조사 방식",
+        "english": "Participant observation"
       },
       {
         "term": "현지조사",
-        "definition": "연구 대상의 생활 현장에 장기간 머물며 자료를 수집하는 실천"
+        "definition": "연구 대상의 생활 현장에 장기간 머물며 자료를 수집하는 실천",
+        "english": "Fieldwork"
       },
       {
         "term": "쿨라",
-        "definition": "트로브리안드 제도를 포함하는 지역의 의례적 귀중품 순환 교환"
+        "definition": "트로브리안드 제도를 포함하는 지역의 의례적 귀중품 순환 교환",
+        "english": "Kula exchange"
       },
       {
         "term": "기능주의",
-        "definition": "제도가 인간의 필요 및 생활 조직에 기여하는 방식에 주목하는 설명"
+        "definition": "제도가 인간의 필요 및 생활 조직에 기여하는 방식에 주목하는 설명",
+        "english": "Functionalism"
       }
     ]
   },
@@ -547,19 +567,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "사회구조",
-        "definition": "실제로 존재하는 사회적 관계의 배열"
+        "definition": "실제로 존재하는 사회적 관계의 배열",
+        "english": "Social structure"
       },
       {
         "term": "기능",
-        "definition": "반복되는 활동이 사회적 구조의 지속에 기여하는 방식"
+        "definition": "반복되는 활동이 사회적 구조의 지속에 기여하는 방식",
+        "english": "Function"
       },
       {
         "term": "관계",
-        "definition": "개인들을 서로 연결하는 제도화된 연결"
+        "definition": "개인들을 서로 연결하는 제도화된 연결",
+        "english": "Social relations"
       },
       {
         "term": "연속성",
-        "definition": "구성원의 교체에도 관계의 구조가 유지되는 과정"
+        "definition": "구성원의 교체에도 관계의 구조가 유지되는 과정",
+        "english": "Continuity"
       }
     ]
   },
@@ -641,19 +665,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "구조",
-        "definition": "개별 요소에 선행하는 관계적 조직 원리"
+        "definition": "개별 요소에 선행하는 관계적 조직 원리",
+        "english": "Structure"
       },
       {
         "term": "관계",
-        "definition": "신화소들이 서로 맺는 대조와 결합"
+        "definition": "신화소들이 서로 맺는 대조와 결합",
+        "english": "Relations"
       },
       {
         "term": "변환",
-        "definition": "서로 다른 신화에서 관계의 배열이 변형되는 과정"
+        "definition": "서로 다른 신화에서 관계의 배열이 변형되는 과정",
+        "english": "Transformation"
       },
       {
         "term": "이항대립",
-        "definition": "삶과 죽음처럼 대립하는 범주를 통해 사고를 조직하는 관계"
+        "definition": "삶과 죽음처럼 대립하는 범주를 통해 사고를 조직하는 관계",
+        "english": "Binary opposition"
       }
     ]
   },
@@ -735,19 +763,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "분류",
-        "definition": "경험을 사회적으로 의미 있는 범주로 배열하는 활동"
+        "definition": "경험을 사회적으로 의미 있는 범주로 배열하는 활동",
+        "english": "Classification"
       },
       {
         "term": "오염",
-        "definition": "기존 분류 질서를 위반하거나 불안정하게 만드는 것으로 인식되는 상태"
+        "definition": "기존 분류 질서를 위반하거나 불안정하게 만드는 것으로 인식되는 상태",
+        "english": "Pollution"
       },
       {
         "term": "경계",
-        "definition": "범주와 영역을 나누고 보호하는 사회적 구분"
+        "definition": "범주와 영역을 나누고 보호하는 사회적 구분",
+        "english": "Boundary"
       },
       {
         "term": "이상현상",
-        "definition": "분류에 맞지 않거나 여러 범주에 걸쳐 있는 사례"
+        "definition": "분류에 맞지 않거나 여러 범주에 걸쳐 있는 사례",
+        "english": "Anomaly"
       }
     ]
   },
@@ -829,19 +861,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "문화",
-        "definition": "사람들이 자신들의 행위에 부여하는 공적으로 공유된 의미의 망"
+        "definition": "사람들이 자신들의 행위에 부여하는 공적으로 공유된 의미의 망",
+        "english": "Culture"
       },
       {
         "term": "의미",
-        "definition": "행위가 특정 사회적 맥락에서 갖는 해석 가능한 중요성"
+        "definition": "행위가 특정 사회적 맥락에서 갖는 해석 가능한 중요성",
+        "english": "Meaning"
       },
       {
         "term": "두꺼운 기술",
-        "definition": "행동뿐 아니라 그것이 의미를 갖게 하는 층위와 맥락을 기술하는 방식"
+        "definition": "행동뿐 아니라 그것이 의미를 갖게 하는 층위와 맥락을 기술하는 방식",
+        "english": "Thick description"
       },
       {
         "term": "해석",
-        "definition": "행위자들이 사용하는 의미 체계에 대한 분석"
+        "definition": "행위자들이 사용하는 의미 체계에 대한 분석",
+        "english": "Interpretation"
       }
     ]
   },
@@ -923,19 +959,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "역사",
-        "definition": "현상의 형성 경로와 변화에 주목하는 설명"
+        "definition": "현상의 형성 경로와 변화에 주목하는 설명",
+        "english": "History"
       },
       {
         "term": "기능",
-        "definition": "실천이 사회 또는 생활 조직에 기여하는 방식에 대한 설명"
+        "definition": "실천이 사회 또는 생활 조직에 기여하는 방식에 대한 설명",
+        "english": "Function"
       },
       {
         "term": "구조",
-        "definition": "요소 간 관계의 조직 원리에 대한 설명"
+        "definition": "요소 간 관계의 조직 원리에 대한 설명",
+        "english": "Structure"
       },
       {
         "term": "의미",
-        "definition": "행위와 상징의 맥락적 중요성에 대한 해석"
+        "definition": "행위와 상징의 맥락적 중요성에 대한 해석",
+        "english": "Meaning"
       }
     ]
   },
@@ -1017,19 +1057,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "실천",
-        "definition": "사회적으로 형성된 성향과 구체적 상황의 만남에서 발생하는 행위"
+        "definition": "사회적으로 형성된 성향과 구체적 상황의 만남에서 발생하는 행위",
+        "english": "Practice"
       },
       {
         "term": "아비투스",
-        "definition": "과거의 사회적 조건이 체화되어 지각과 행위를 생성하는 지속적 성향"
+        "definition": "과거의 사회적 조건이 체화되어 지각과 행위를 생성하는 지속적 성향",
+        "english": "Habitus"
       },
       {
         "term": "독사",
-        "definition": "당연하게 받아들여져 질문의 대상으로 잘 드러나지 않는 세계의 전제"
+        "definition": "당연하게 받아들여져 질문의 대상으로 잘 드러나지 않는 세계의 전제",
+        "english": "Doxa"
       },
       {
         "term": "체화",
-        "definition": "사회적 질서와 성향이 신체적 습관으로 형성되는 과정"
+        "definition": "사회적 질서와 성향이 신체적 습관으로 형성되는 과정",
+        "english": "Embodiment"
       }
     ]
   },
@@ -1111,19 +1155,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "규율",
-        "definition": "신체를 훈련하고 배치하며 유용하고 순응적인 능력을 생산하는 권력 기술"
+        "definition": "신체를 훈련하고 배치하며 유용하고 순응적인 능력을 생산하는 권력 기술",
+        "english": "Discipline"
       },
       {
         "term": "감시",
-        "definition": "행위를 지속적으로 관찰 가능하게 만드는 장치"
+        "definition": "행위를 지속적으로 관찰 가능하게 만드는 장치",
+        "english": "Surveillance"
       },
       {
         "term": "정상화",
-        "definition": "행위를 기준과 비교하고 편차를 교정하는 과정"
+        "definition": "행위를 기준과 비교하고 편차를 교정하는 과정",
+        "english": "Normalization"
       },
       {
         "term": "시험",
-        "definition": "감시와 정상화 판단을 결합하여 개인을 기록하고 분류하는 기술"
+        "definition": "감시와 정상화 판단을 결합하여 개인을 기록하고 분류하는 기술",
+        "english": "Examination"
       }
     ]
   },
@@ -1205,19 +1253,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "담론",
-        "definition": "대상에 관한 진술과 지식 생산을 조직하는 역사적 실천"
+        "definition": "대상에 관한 진술과 지식 생산을 조직하는 역사적 실천",
+        "english": "Discourse"
       },
       {
         "term": "생산적 권력",
-        "definition": "금지에 그치지 않고 지식·능력·주체를 형성하는 권력"
+        "definition": "금지에 그치지 않고 지식·능력·주체를 형성하는 권력",
+        "english": "Productive power"
       },
       {
         "term": "생명권력",
-        "definition": "인구의 생명 과정과 신체를 관리하는 권력의 양식"
+        "definition": "인구의 생명 과정과 신체를 관리하는 권력의 양식",
+        "english": "Biopower"
       },
       {
         "term": "억압 가설",
-        "definition": "근대 사회가 성을 주로 억압해 왔다는 설명에 대한 비판적 검토"
+        "definition": "근대 사회가 성을 주로 억압해 왔다는 설명에 대한 비판적 검토",
+        "english": "Repressive hypothesis"
       }
     ]
   },
@@ -1299,19 +1351,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "문화적 논리",
-        "definition": "필요와 효용에 의미를 부여하는 문화적으로 구성된 관계 체계"
+        "definition": "필요와 효용에 의미를 부여하는 문화적으로 구성된 관계 체계",
+        "english": "Cultural logic"
       },
       {
         "term": "상징",
-        "definition": "사물과 행위에 사회적으로 의미를 부여하는 형식"
+        "definition": "사물과 행위에 사회적으로 의미를 부여하는 형식",
+        "english": "Symbol"
       },
       {
         "term": "효용",
-        "definition": "문화적 가치 체계 속에서 규정되는 유용성"
+        "definition": "문화적 가치 체계 속에서 규정되는 유용성",
+        "english": "Utility"
       },
       {
         "term": "물질주의",
-        "definition": "문화의 형식을 물질적 필요나 실용적 이해로 환원하는 설명"
+        "definition": "문화의 형식을 물질적 필요나 실용적 이해로 환원하는 설명",
+        "english": "Materialism"
       }
     ]
   },
@@ -1393,19 +1449,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "오리엔탈리즘",
-        "definition": "동양을 지식과 통치의 대상으로 구성하는 역사적 담론 및 제도"
+        "definition": "동양을 지식과 통치의 대상으로 구성하는 역사적 담론 및 제도",
+        "english": "Orientalism"
       },
       {
         "term": "타자화",
-        "definition": "집단을 자기와 구별되는 대상으로 구성하는 과정"
+        "definition": "집단을 자기와 구별되는 대상으로 구성하는 과정",
+        "english": "Othering"
       },
       {
         "term": "담론",
-        "definition": "특정 대상에 관해 말하고 지식을 생산하는 체계"
+        "definition": "특정 대상에 관해 말하고 지식을 생산하는 체계",
+        "english": "Discourse"
       },
       {
         "term": "재현",
-        "definition": "대상을 묘사하면서 동시에 특정 방식으로 구성하는 실천"
+        "definition": "대상을 묘사하면서 동시에 특정 방식으로 구성하는 실천",
+        "english": "Representation"
       }
     ]
   },
@@ -1487,19 +1547,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "민족지적 권위",
-        "definition": "민족지학자의 설명이 믿을 만한 지식으로 승인되는 역사적 방식"
+        "definition": "민족지학자의 설명이 믿을 만한 지식으로 승인되는 역사적 방식",
+        "english": "Ethnographic authority"
       },
       {
         "term": "재현",
-        "definition": "현장의 사람과 사건을 텍스트로 구성하는 실천"
+        "definition": "현장의 사람과 사건을 텍스트로 구성하는 실천",
+        "english": "Representation"
       },
       {
         "term": "대화",
-        "definition": "연구자와 현지인의 상호작용을 지식 생산의 일부로 드러내는 방식"
+        "definition": "연구자와 현지인의 상호작용을 지식 생산의 일부로 드러내는 방식",
+        "english": "Dialogue"
       },
       {
         "term": "다성성",
-        "definition": "여러 목소리가 텍스트 안에 나타나는 서술 방식"
+        "definition": "여러 목소리가 텍스트 안에 나타나는 서술 방식",
+        "english": "Polyphony"
       }
     ]
   },
@@ -1581,19 +1645,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "문화번역",
-        "definition": "서로 다른 문화적 의미를 해석하고 다른 언어의 범주로 옮기는 실천"
+        "definition": "서로 다른 문화적 의미를 해석하고 다른 언어의 범주로 옮기는 실천",
+        "english": "Cultural translation"
       },
       {
         "term": "권력",
-        "definition": "어떤 해석과 번역이 승인되는지를 조직하는 불균등한 관계"
+        "definition": "어떤 해석과 번역이 승인되는지를 조직하는 불균등한 관계",
+        "english": "Power"
       },
       {
         "term": "언어",
-        "definition": "번역 가능성과 개념적 차이를 매개하는 사회적 실천"
+        "definition": "번역 가능성과 개념적 차이를 매개하는 사회적 실천",
+        "english": "Language"
       },
       {
         "term": "비대칭",
-        "definition": "번역하는 쪽과 번역되는 쪽의 언어 및 제도적 권위가 불균등한 상태"
+        "definition": "번역하는 쪽과 번역되는 쪽의 언어 및 제도적 권위가 불균등한 상태",
+        "english": "Asymmetry"
       }
     ]
   },
@@ -1675,19 +1743,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "재현",
-        "definition": "대신 말하는 정치적 대표와 대상을 묘사하는 재현의 두 문제"
+        "definition": "대신 말하는 정치적 대표와 대상을 묘사하는 재현의 두 문제",
+        "english": "Representation (Vertretung / Darstellung)"
       },
       {
         "term": "서발턴",
-        "definition": "지배적 지식과 정치적 대표 체계에서 구조적으로 배제되는 위치"
+        "definition": "지배적 지식과 정치적 대표 체계에서 구조적으로 배제되는 위치",
+        "english": "Subaltern"
       },
       {
         "term": "인식론적 폭력",
-        "definition": "특정 주체의 지식과 발화가 성립하거나 승인될 조건을 훼손하는 작용"
+        "definition": "특정 주체의 지식과 발화가 성립하거나 승인될 조건을 훼손하는 작용",
+        "english": "Epistemic violence"
       },
       {
         "term": "매개",
-        "definition": "발화와 청취 사이에 개입하는 제도·담론·대표 체계"
+        "definition": "발화와 청취 사이에 개입하는 제도·담론·대표 체계",
+        "english": "Mediation"
       }
     ]
   },
@@ -1769,19 +1841,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "새비지 슬롯",
-        "definition": "서구의 상상 속에서 비서구적 타자에게 배정된 역사적 위치"
+        "definition": "서구의 상상 속에서 비서구적 타자에게 배정된 역사적 위치",
+        "english": "Savage slot"
       },
       {
         "term": "타자성",
-        "definition": "자기와 구분되는 타자를 구성하는 관계적 과정"
+        "definition": "자기와 구분되는 타자를 구성하는 관계적 과정",
+        "english": "Otherness"
       },
       {
         "term": "지식 생산",
-        "definition": "대상과 질문을 가능하게 하는 제도적·역사적 실천"
+        "definition": "대상과 질문을 가능하게 하는 제도적·역사적 실천",
+        "english": "Knowledge production"
       },
       {
         "term": "역사성",
-        "definition": "개념과 학문적 위치가 특정 역사적 조건에서 형성된다는 성격"
+        "definition": "개념과 학문적 위치가 특정 역사적 조건에서 형성된다는 성격",
+        "english": "Historicity"
       }
     ]
   },
@@ -1863,19 +1939,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "행위성",
-        "definition": "저항에 국한되지 않는 역사적으로 형성된 행위 능력"
+        "definition": "저항에 국한되지 않는 역사적으로 형성된 행위 능력",
+        "english": "Agency"
       },
       {
         "term": "체화",
-        "definition": "반복적 신체 실천을 통해 성향과 능력을 형성하는 과정"
+        "definition": "반복적 신체 실천을 통해 성향과 능력을 형성하는 과정",
+        "english": "Embodiment"
       },
       {
         "term": "주체화",
-        "definition": "권력과 규범을 통해 특정한 주체가 형성되는 과정"
+        "definition": "권력과 규범을 통해 특정한 주체가 형성되는 과정",
+        "english": "Subjectivation"
       },
       {
         "term": "규범",
-        "definition": "행동을 제한할 뿐 아니라 능력과 열망을 형성하는 사회적 기준"
+        "definition": "행동을 제한할 뿐 아니라 능력과 열망을 형성하는 사회적 기준",
+        "english": "Norms"
       }
     ]
   },
@@ -1957,19 +2037,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "기표",
-        "definition": "기호의 소리 이미지 또는 표현 측면"
+        "definition": "기호의 소리 이미지 또는 표현 측면",
+        "english": "Signifier"
       },
       {
         "term": "기의",
-        "definition": "기호가 결합하는 개념적 측면"
+        "definition": "기호가 결합하는 개념적 측면",
+        "english": "Signified"
       },
       {
         "term": "자의성",
-        "definition": "기표와 기의의 결합에 자연적 필연성이 없다는 원리"
+        "definition": "기표와 기의의 결합에 자연적 필연성이 없다는 원리",
+        "english": "Arbitrariness"
       },
       {
         "term": "차이",
-        "definition": "기호의 가치가 다른 기호와의 관계에서 형성된다는 원리"
+        "definition": "기호의 가치가 다른 기호와의 관계에서 형성된다는 원리",
+        "english": "Difference"
       }
     ]
   },
@@ -2051,19 +2135,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "기호",
-        "definition": "대상을 어떤 측면에서 나타내며 해석항을 산출하는 것"
+        "definition": "대상을 어떤 측면에서 나타내며 해석항을 산출하는 것",
+        "english": "Sign"
       },
       {
         "term": "대상",
-        "definition": "기호가 지시하거나 관계하는 것"
+        "definition": "기호가 지시하거나 관계하는 것",
+        "english": "Object"
       },
       {
         "term": "해석항",
-        "definition": "기호와 대상의 관계를 매개하는 의미 효과 또는 후속 기호"
+        "definition": "기호와 대상의 관계를 매개하는 의미 효과 또는 후속 기호",
+        "english": "Interpretant"
       },
       {
         "term": "아이콘·인덱스·상징",
-        "definition": "유사성·실제적 연결·관습이나 법칙에 근거하는 기호 관계의 유형"
+        "definition": "유사성·실제적 연결·관습이나 법칙에 근거하는 기호 관계의 유형",
+        "english": "Icon, index, and symbol"
       }
     ]
   },
@@ -2145,19 +2233,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "지시적 기능",
-        "definition": "맥락이나 대상에 관한 정보에 초점을 두는 언어 기능"
+        "definition": "맥락이나 대상에 관한 정보에 초점을 두는 언어 기능",
+        "english": "Referential function"
       },
       {
         "term": "시적 기능",
-        "definition": "메시지 자체의 구성과 형식에 초점을 두는 기능"
+        "definition": "메시지 자체의 구성과 형식에 초점을 두는 기능",
+        "english": "Poetic function"
       },
       {
         "term": "메타언어",
-        "definition": "사용 중인 코드 자체를 설명하거나 확인하는 기능"
+        "definition": "사용 중인 코드 자체를 설명하거나 확인하는 기능",
+        "english": "Metalingual function"
       },
       {
         "term": "다기능성",
-        "definition": "하나의 발화에서 여러 언어 기능이 함께 작동하는 성격"
+        "definition": "하나의 발화에서 여러 언어 기능이 함께 작동하는 성격",
+        "english": "Multifunctionality"
       }
     ]
   },
@@ -2239,19 +2331,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "인덱스",
-        "definition": "대상과의 실제적 또는 맥락적 연결을 통해 의미하는 기호"
+        "definition": "대상과의 실제적 또는 맥락적 연결을 통해 의미하는 기호",
+        "english": "Index"
       },
       {
         "term": "지표성",
-        "definition": "언어 형식이 사용 맥락을 가리키거나 구성하는 성격"
+        "definition": "언어 형식이 사용 맥락을 가리키거나 구성하는 성격",
+        "english": "Indexicality"
       },
       {
         "term": "맥락",
-        "definition": "발화의 해석에 관여하는 참여자·상황·관계"
+        "definition": "발화의 해석에 관여하는 참여자·상황·관계",
+        "english": "Context"
       },
       {
         "term": "언어 범주",
-        "definition": "문법 및 언어적 구별이 사회문화적 의미와 연결되는 체계"
+        "definition": "문법 및 언어적 구별이 사회문화적 의미와 연결되는 체계",
+        "english": "Linguistic categories"
       }
     ]
   },
@@ -2333,19 +2429,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "지표적 질서",
-        "definition": "언어 형식의 사회적 의미가 지표적 관계의 층위 속에서 재구성되는 방식"
+        "definition": "언어 형식의 사회적 의미가 지표적 관계의 층위 속에서 재구성되는 방식",
+        "english": "Indexical order"
       },
       {
         "term": "사회적 의미",
-        "definition": "언어 사용이 특정 사회적 관계·유형·가치와 연결되어 갖는 의미"
+        "definition": "언어 사용이 특정 사회적 관계·유형·가치와 연결되어 갖는 의미",
+        "english": "Social meaning"
       },
       {
         "term": "이데올로기",
-        "definition": "언어 형식과 사회적 차이의 연결을 정당화하거나 해석하는 관념"
+        "definition": "언어 형식과 사회적 차이의 연결을 정당화하거나 해석하는 관념",
+        "english": "Ideology"
       },
       {
         "term": "맥락화",
-        "definition": "발화가 특정 상황과 사회적 관계 속에서 해석되는 과정"
+        "definition": "발화가 특정 상황과 사회적 관계 속에서 해석되는 과정",
+        "english": "Contextualization"
       }
     ]
   },
@@ -2427,19 +2527,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "언어 이데올로기",
-        "definition": "언어에 대한 문화적 관념과 사회적 이해의 연결"
+        "definition": "언어에 대한 문화적 관념과 사회적 이해의 연결",
+        "english": "Language ideology"
       },
       {
         "term": "도상화",
-        "definition": "언어적 차이가 사회적 집단의 본질을 닮은 것으로 해석되는 과정"
+        "definition": "언어적 차이가 사회적 집단의 본질을 닮은 것으로 해석되는 과정",
+        "english": "Iconization"
       },
       {
         "term": "재귀성",
-        "definition": "한 수준의 대립이 다른 수준의 관계에 투사되는 과정(fractal recursivity)"
+        "definition": "한 수준의 대립이 다른 수준의 관계에 투사되는 과정(fractal recursivity)",
+        "english": "Fractal recursivity"
       },
       {
         "term": "지우기",
-        "definition": "이데올로기적 도식과 맞지 않는 차이나 복잡성이 보이지 않게 되는 과정"
+        "definition": "이데올로기적 도식과 맞지 않는 차이나 복잡성이 보이지 않게 되는 과정",
+        "english": "Erasure"
       }
     ]
   },
@@ -2521,19 +2625,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "다기능성",
-        "definition": "언어가 지시 외에도 관계 형성·표현 등 여러 기능을 수행하는 성격"
+        "definition": "언어가 지시 외에도 관계 형성·표현 등 여러 기능을 수행하는 성격",
+        "english": "Multifunctionality"
       },
       {
         "term": "언어 이데올로기",
-        "definition": "언어에 관한 관념이 사회적 이해 및 실천과 연결되는 방식"
+        "definition": "언어에 관한 관념이 사회적 이해 및 실천과 연결되는 방식",
+        "english": "Language ideology"
       },
       {
         "term": "실천",
-        "definition": "언어 사용을 사회적으로 조직되고 체화된 활동으로 보는 관점"
+        "definition": "언어 사용을 사회적으로 조직되고 체화된 활동으로 보는 관점",
+        "english": "Practice"
       },
       {
         "term": "행위성",
-        "definition": "사회문화적으로 매개되는 행위 능력"
+        "definition": "사회문화적으로 매개되는 행위 능력",
+        "english": "Agency"
       }
     ]
   },
@@ -2615,19 +2723,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "블랙박스",
-        "definition": "안정적으로 작동하는 기술이나 사실의 내부 구성 과정이 가려진 상태"
+        "definition": "안정적으로 작동하는 기술이나 사실의 내부 구성 과정이 가려진 상태",
+        "english": "Black box"
       },
       {
         "term": "네트워크",
-        "definition": "인간과 비인간 요소가 연결되는 이질적 관계망"
+        "definition": "인간과 비인간 요소가 연결되는 이질적 관계망",
+        "english": "Network"
       },
       {
         "term": "번역",
-        "definition": "행위자들의 이해관계와 활동이 연결되고 변형되는 과정"
+        "definition": "행위자들의 이해관계와 활동이 연결되고 변형되는 과정",
+        "english": "Translation"
       },
       {
         "term": "과학적 사실",
-        "definition": "논쟁과 실험 및 여러 연결을 통해 안정화된 지식 주장"
+        "definition": "논쟁과 실험 및 여러 연결을 통해 안정화된 지식 주장",
+        "english": "Scientific fact"
       }
     ]
   },
@@ -2709,19 +2821,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "위치 지어진 지식",
-        "definition": "구체적인 위치와 조건에서 생산되며 그 위치에 책임지는 지식"
+        "definition": "구체적인 위치와 조건에서 생산되며 그 위치에 책임지는 지식",
+        "english": "Situated knowledges"
       },
       {
         "term": "부분적 관점",
-        "definition": "어떤 관점도 전체를 초월해 볼 수 없다는 인식"
+        "definition": "어떤 관점도 전체를 초월해 볼 수 없다는 인식",
+        "english": "Partial perspective"
       },
       {
         "term": "객관성",
-        "definition": "체화되고 위치 지어진 관점의 책임성을 요구하는 지식의 이상"
+        "definition": "체화되고 위치 지어진 관점의 책임성을 요구하는 지식의 이상",
+        "english": "Objectivity"
       },
       {
         "term": "책임",
-        "definition": "자신의 지식 생산 위치와 결과에 대해 응답할 의무"
+        "definition": "자신의 지식 생산 위치와 결과에 대해 응답할 의무",
+        "english": "Accountability"
       }
     ]
   },
@@ -2803,19 +2919,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "디지털 민족지",
-        "definition": "디지털 기술을 둘러싼 실천과 의미를 민족지적으로 연구하는 접근"
+        "definition": "디지털 기술을 둘러싼 실천과 의미를 민족지적으로 연구하는 접근",
+        "english": "Digital ethnography"
       },
       {
         "term": "문화정치",
-        "definition": "미디어의 사용과 구성에 얽힌 권력·정체성·가치의 관계"
+        "definition": "미디어의 사용과 구성에 얽힌 권력·정체성·가치의 관계",
+        "english": "Cultural politics"
       },
       {
         "term": "매개",
-        "definition": "기술이 사회적 관계와 표현을 형성하고 변형하는 과정"
+        "definition": "기술이 사회적 관계와 표현을 형성하고 변형하는 과정",
+        "english": "Mediation"
       },
       {
         "term": "현장",
-        "definition": "연구 문제에 따라 구성되는 사회적 관계와 실천의 조사 범위"
+        "definition": "연구 문제에 따라 구성되는 사회적 관계와 실천의 조사 범위",
+        "english": "Field"
       }
     ]
   },
@@ -2897,19 +3017,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "알고리즘 문화",
-        "definition": "알고리즘을 여러 실천과 관계를 통해 구성되는 문화적 대상으로 보는 관점"
+        "definition": "알고리즘을 여러 실천과 관계를 통해 구성되는 문화적 대상으로 보는 관점",
+        "english": "Algorithms as culture"
       },
       {
         "term": "ethnographic scavenging",
-        "definition": "접근 가능한 다양한 자료와 상황을 모아 기술의 문화적 삶을 조사하는 전술"
+        "definition": "접근 가능한 다양한 자료와 상황을 모아 기술의 문화적 삶을 조사하는 전술",
+        "english": "Ethnographic scavenging"
       },
       {
         "term": "접근",
-        "definition": "연구자와 기술 시스템 사이의 불균등한 접근 조건"
+        "definition": "연구자와 기술 시스템 사이의 불균등한 접근 조건",
+        "english": "Access"
       },
       {
         "term": "방법론",
-        "definition": "기술을 단일하고 고정된 대상으로 전제하지 않고 조사하는 방법"
+        "definition": "기술을 단일하고 고정된 대상으로 전제하지 않고 조사하는 방법",
+        "english": "Methodology"
       }
     ]
   },
@@ -2991,19 +3115,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "추천 시스템",
-        "definition": "이용자와 항목에 관한 정보를 활용해 선택지를 제안하는 기술 체계"
+        "definition": "이용자와 항목에 관한 정보를 활용해 선택지를 제안하는 기술 체계",
+        "english": "Recommendation systems"
       },
       {
         "term": "개발자",
-        "definition": "추천 시스템을 설계·운영하고 인간과 취향을 특정 방식으로 이해하는 사람들"
+        "definition": "추천 시스템을 설계·운영하고 인간과 취향을 특정 방식으로 이해하는 사람들",
+        "english": "Developers"
       },
       {
         "term": "취향",
-        "definition": "기술적 측정과 문화적 해석의 대상이 되는 선호"
+        "definition": "기술적 측정과 문화적 해석의 대상이 되는 선호",
+        "english": "Taste"
       },
       {
         "term": "기술적 실천",
-        "definition": "기술의 설계와 운영을 이루는 일상적 활동"
+        "definition": "기술의 설계와 운영을 이루는 일상적 활동",
+        "english": "Technical practice"
       }
     ]
   },
@@ -3085,19 +3213,23 @@ window.READINGS = [
     "concepts": [
       {
         "term": "symbol grounding",
-        "definition": "기호가 세계의 대상이나 경험과 연결되어 의미를 갖는다는 문제"
+        "definition": "기호가 세계의 대상이나 경험과 연결되어 의미를 갖는다는 문제",
+        "english": "Symbol grounding"
       },
       {
         "term": "ladder of reference",
-        "definition": "지시를 언어의 기본 기능으로 두고 다른 기능을 그 위에 배치하는 위계적 언어관"
+        "definition": "지시를 언어의 기본 기능으로 두고 다른 기능을 그 위에 배치하는 위계적 언어관",
+        "english": "Ladder of reference"
       },
       {
         "term": "semiotic hinge",
-        "definition": "기호학적 관점에서 계산적 언어와 문화적 의미의 연결을 검토하는 문제틀"
+        "definition": "기호학적 관점에서 계산적 언어와 문화적 의미의 연결을 검토하는 문제틀",
+        "english": "Semiotic hinge"
       },
       {
         "term": "ideology",
-        "definition": "언어의 형식과 사회적 의미가 결합하며 문화적 질서를 구성하는 방식"
+        "definition": "언어의 형식과 사회적 의미가 결합하며 문화적 질서를 구성하는 방식",
+        "english": "Ideology"
       }
     ]
   }
