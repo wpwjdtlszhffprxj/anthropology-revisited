@@ -1,2 +1,2 @@
-// Use the public publishable/anon key only. Never use a service role key.
-window.COMMENT_CONFIG = {url:'',key:''};
+// Public publishable key only; access controlled by RLS.
+window.COMMENT_CONFIG = {url:'https://eviokhqjubgbsbhcsihd.supabase.co',key:'sb_publishable_vjvWFTSTbLYhhIjrCTUnZw_wvm0-0NL'};
